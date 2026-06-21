@@ -1,8 +1,8 @@
-# Personal Finance Ledger
+# Python CLI Personal Finance Ledger
 
 A Python command-line application for tracking personal expenses and generating simple spending summaries.
 
-This repository is designed as a portfolio project for backend engineering fundamentals: data persistence, input validation, modular functions, automated tests, and clean Git history.
+This repository is designed as a Python CLI portfolio project for backend engineering fundamentals: data persistence, input validation, modular functions, automated tests, and clean Git history.
 
 This project demonstrates:
 
